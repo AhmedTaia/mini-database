@@ -1,0 +1,82 @@
+# Sample commands - run inside the program with:  RUN sample_commands.txt
+# Shows every feature. Lines starting with # are skipped.
+
+HELP
+FIELDS
+LIST 5
+
+# --- queries with NO index (full scan) ---
+FIND HomeTeam = Arsenal
+SORT HomeShots DESC LIMIT 5
+TOP 5 AwayGoals
+
+# --- create indexes (3+ at the same time, both kinds) ---
+CREATE HASH HomeTeam
+CREATE AVL HomeGoals
+CREATE AVL HomeTeam
+CREATE HASH Referee
+INDEXES
+
+# exact match (hash index) / range (AVL) / sorted / top-k / min / max
+FIND HomeTeam = Arsenal
+FIND Referee = M Oliver LIMIT 5
+RANGE HomeGoals 5 8
+SORT HomeGoals DESC LIMIT 5
+TOP 5 HomeGoals
+BOTTOM 3 HomeGoals
+MAX HomeGoals
+MIN HomeGoals
+
+# combined conditions on two fields
+FIND HomeTeam = Man City AND HomeGoals >= 4
+FIND HomeGoals > 3 AND AwayGoals > 2
+
+# count + average over a condition
+STATS HomeGoals WHERE HomeTeam = Liverpool
+STATS AwayGoals WHERE Result = A AND HomeTeam = Man United
+STATS HomeShots
+
+# AVL tree info and drawing (20 teams = small tree)
+TREE HomeTeam
+TREE HomeGoals
+
+# measure how much faster the index is
+BENCH HomeTeam Arsenal
+
+# --- record management: indexes stay in sync ---
+ADD 381|2024-05-26|Arsenal|Chelsea|M Oliver|H|9|1|15|9|6|3|1|2
+MAX HomeGoals
+UPDATE 381 HomeGoals 2
+UPDATE 381 Referee A Taylor
+GET 381
+MAX HomeGoals
+FIND HomeTeam = Arsenal AND Referee = A Taylor
+ADD 381|2024-05-26|Arsenal|Chelsea|M Oliver|H|2|1|15|9|6|3|1|2
+DELETE 381
+GET 381
+TREE HomeTeam
+
+# drop an index -> the same query goes back to a full scan
+DROP HASH HomeTeam
+FIND HomeTeam = Arsenal LIMIT 3
+DROP AVL HomeTeam
+FIND HomeTeam = Arsenal LIMIT 3
+
+# save to a separate file (so the original stays clean for the demo)
+SAVE matches_backup.txt
+
+# --- invalid commands: each prints a clear error, nothing crashes ---
+SELECT * FROM matches
+FIND Stadium = Anfield
+FIND HomeGoals = three
+RANGE HomeGoals 6 2
+TOP -3 HomeGoals
+ADD 1|2024-01-01|A|B|C|H|1|1|1|1|1|1|1|1
+ADD 999|not-a-date|A|B|C|H|1|1
+UPDATE 99999 HomeGoals 1
+DELETE abc
+CREATE BTREE HomeTeam
+CREATE AVL HomeGoals
+TREE Referee
+STATS Referee
+RUN sample_commands.txt
