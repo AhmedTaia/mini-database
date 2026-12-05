@@ -3,9 +3,9 @@
   Our database: Premier League 2023/24 matches
 
   Team:
-    Haneen - 900241192
+    Haneen Zalata - 900241192
     Teya   - 900251753
-    Ahmed  - 9002422349
+    Ahmed Taia - 900242349
 
   Who did what:
     Haneen - Key, Record, HashIndex, Sorter (merge sort)
@@ -123,8 +123,8 @@
   ---------------- 4. Commands ----------------
 
   Commands aren't case sensitive. Put spaces around = < > etc.
-  You can add LIMIT n at the end of a query to show more or fewer rows
-  (it shows 15 by default).
+  Row queries can end with LIMIT n. The default is 15 rows, or k rows
+  for TOP and BOTTOM.
 
   FIND field op value [AND field op value]   FIND HomeTeam = Arsenal
      op can be = != < > <= >=               FIND HomeTeam = Liverpool AND HomeGoals >= 3

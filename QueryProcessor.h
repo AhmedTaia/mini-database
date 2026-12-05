@@ -23,9 +23,9 @@ class QueryProcessor
 private:
     Database& db;
     bool runningFile;   // true while RUN is going through a file
-    int displayLimit;   // how many rows to print
+    int displayLimit;   // 0 means use the command's default
 
-    std::vector<std::string> tokenize(std::string line) const;
+    bool tokenize(const std::string& line, std::vector<std::string>& tokens) const;
     bool parseConditions(const std::vector<std::string>& t, int start, std::vector<Condition>& conds, std::string& error) const;
     bool parseValue(int field, std::string text, Key& value, std::string& error) const;
     bool matches(const Record& r, const Condition& c) const;

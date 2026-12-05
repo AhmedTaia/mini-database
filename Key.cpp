@@ -1,5 +1,7 @@
 // Haneen
 #include "Key.h"
+#include <iomanip>
+#include <limits>
 #include <sstream>
 
 using namespace std;
@@ -53,14 +55,14 @@ string Key::toString() const
     if (!numeric)
         return text;
     ostringstream out;
-    out << number;   // so 3 prints as 3 not 3.000000
+    out << setprecision(numeric_limits<double>::digits10) << number;
     return out.str();
 }
 
 string Key::hashText() const
 {
     if (numeric)
-        return toString();
+        return number == 0 ? "0" : toString();   // +0 and -0 compare equal
     return lower;
 }
 

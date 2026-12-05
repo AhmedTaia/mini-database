@@ -25,9 +25,13 @@ bool Database::load(string file, string& message)
     ifstream in(file);
     if (!in)
     {
+        if (fileName.empty())
+            fileName = file;   // SAVE can create the file on a fresh start
         message = "could not open " + file;
         return false;
     }
+    for (int i = 0; i < (int)records.size(); i++)
+        removeFromIndexes(records[i]);
     records.clear();
     comments.clear();
     fileName = file;
@@ -88,6 +92,12 @@ bool Database::save(string file, string& message)
     for (int i = 0; i < (int)records.size(); i++)
         out << records[i].toLine() << endl;
 
+    out.close();
+    if (!out)
+    {
+        message = "could not finish writing " + file;
+        return false;
+    }
     message = "saved " + to_string(records.size()) + " records to " + file;
     return true;
 }

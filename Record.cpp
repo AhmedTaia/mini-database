@@ -63,7 +63,7 @@ bool parseInt(string s, int& result)
     double d;
     if (!parseNumber(s, d))
         return false;
-    if (d != (int)d || d > 1000000000 || d < -1000000000)
+    if (d > 1000000000 || d < -1000000000 || d != (int)d)
         return false;
     result = (int)d;
     return true;
@@ -141,7 +141,8 @@ bool Record::setValue(int field, string value, string& error)
             error = FIELD_NAMES[field] + " must be a number >= 0 (got \"" + value + "\")";
             return false;
         }
-        value = Key(d).toString();
+        // Keep the validated decimal text so saving and reading it back
+        // cannot round it or introduce exponent notation.
     }
     else if (field == 5) // Result
     {
@@ -221,9 +222,12 @@ ostream& operator<<(ostream& out, const Record& r)
     for (int i = 0; i < NUM_FIELDS; i++)
     {
         string v = r.getValue(i);
-        if ((int)v.size() >= FIELD_WIDTH[i])
+        if (!FIELD_IS_NUMERIC[i] && (int)v.size() >= FIELD_WIDTH[i])
             v = v.substr(0, FIELD_WIDTH[i] - 1);
-        out << left << setw(FIELD_WIDTH[i]) << v;
+        int width = FIELD_WIDTH[i];
+        if ((int)v.size() >= width)
+            width = (int)v.size() + 1;
+        out << left << setw(width) << v;
     }
     return out;
 }

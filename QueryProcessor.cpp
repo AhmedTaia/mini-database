@@ -14,15 +14,14 @@ const int BENCH_REPEATS = 2000;   // one query is too fast to time, so we repeat
 QueryProcessor::QueryProcessor(Database& database) : db(database)
 {
     runningFile = false;
-    displayLimit = DEFAULT_LIMIT;
+    displayLimit = 0;
 }
 
 // ---- helpers ----
 
 // splits a line into words by spaces. "text in quotes" stays one word.
-vector<string> QueryProcessor::tokenize(string line) const
+bool QueryProcessor::tokenize(const string& line, vector<string>& tokens) const
 {
-    vector<string> tokens;
     string cur = "";
     bool inQuotes = false;
     for (int i = 0; i < (int)line.size(); i++)
@@ -41,7 +40,7 @@ vector<string> QueryProcessor::tokenize(string line) const
     }
     if (!cur.empty())
         tokens.push_back(cur);
-    return tokens;
+    return !inQuotes;
 }
 
 string QueryProcessor::joinTokens(const vector<string>& t, int from) const
@@ -244,8 +243,9 @@ void QueryProcessor::printResults(const vector<int>& ids, string method) const
         return;
     }
     printTableHeader();
+    int limit = displayLimit == 0 ? DEFAULT_LIMIT : displayLimit;
     int shown = 0;
-    for (int i = 0; i < (int)ids.size() && shown < displayLimit; i++)
+    for (int i = 0; i < (int)ids.size() && shown < limit; i++)
     {
         const Record* r = db.findById(ids[i]);
         if (r != nullptr)
@@ -276,8 +276,8 @@ void QueryProcessor::cmdHelp() const
          << "  MIN <field> / MAX <field>           MAX AwayGoals\n"
          << "  STATS <numField> [WHERE <conditions>]   STATS HomeGoals WHERE HomeTeam = Arsenal\n"
          << "  GET <id>                            GET 42\n"
-         << "  LIST [n]                            LIST 10\n"
-         << "  Any query can end with LIMIT <n> to show more/fewer rows (default " << DEFAULT_LIMIT << ").\n"
+         << "  LIST [n] (alias SHOW)                LIST 10\n"
+         << "  Row queries accept LIMIT <n> (default " << DEFAULT_LIMIT << ", or k for TOP/BOTTOM).\n"
          << "  RECORDS\n"
          << "  ADD <14 values separated by |>      ADD 381|2024-05-26|Arsenal|Chelsea|M Oliver|H|2|1|15|9|6|3|1|2\n"
          << "  UPDATE <id> <field> <value>         UPDATE 381 Referee A Taylor\n"
@@ -287,13 +287,13 @@ void QueryProcessor::cmdHelp() const
          << "  CREATE HASH|AVL <field>             CREATE AVL HomeGoals\n"
          << "  DROP HASH|AVL <field>               DROP HASH Referee\n"
          << "  INDEXES                             list all indexes and their stats\n"
-         << "  TREE <field>                        show height, node count and drawing of an AVL index\n"
-         << "  BENCH <field> <value>               time full scan vs index for an exact match\n"
+         << "  TREE <field>                        TREE HomeGoals\n"
+         << "  BENCH <field> <value>               BENCH HomeTeam Arsenal\n"
          << "  OTHER\n"
          << "  FIELDS                              list all fields\n"
-         << "  RUN <file>                          run every command in a text file\n"
+         << "  RUN <file>                          RUN sample_commands.txt\n"
          << "  HELP                                this list\n"
-         << "  EXIT                                quit (remember to SAVE first)" << endl;
+         << "  EXIT (alias QUIT)                    quit (remember to SAVE first)" << endl;
 }
 
 void QueryProcessor::cmdFields() const
@@ -438,7 +438,7 @@ void QueryProcessor::cmdTop(const vector<string>& t, bool highest)
     }
     if (!getField(t[2], field, false))
         return;
-    if (displayLimit == DEFAULT_LIMIT && k > displayLimit)
+    if (displayLimit == 0)
         displayLimit = k;   // show all k rows unless they wrote LIMIT
 
     Index* idx = db.findIndex(field, true);
@@ -527,7 +527,7 @@ void QueryProcessor::cmdStats(const vector<string>& t)
     cout << "Method: " << method << endl;
     if (ids.empty())
     {
-        cout << "No matching records, so there is no average." << endl;
+        cout << FIELD_NAMES[field] << ":  count = 0 (no matching records, no average)" << endl;
         return;
     }
     double sum = 0, mn = 0, mx = 0;
@@ -540,8 +540,8 @@ void QueryProcessor::cmdStats(const vector<string>& t)
     }
     cout << FIELD_NAMES[field] << ":  count = " << ids.size()
          << ",  average = " << fixed << setprecision(2) << sum / ids.size()
-         << ",  sum = " << setprecision(0) << sum
-         << ",  min = " << mn << ",  max = " << mx << endl;
+         << ",  sum = " << Key(sum).toString()
+         << ",  min = " << Key(mn).toString() << ",  max = " << Key(mx).toString() << endl;
     cout.unsetf(ios::fixed);
     cout << setprecision(6);
 }
@@ -551,8 +551,8 @@ void QueryProcessor::cmdStats(const vector<string>& t)
 void QueryProcessor::cmdAdd(string line)
 {
     line = trim(line);
-    int space = line.find(' ');
-    if (space == (int)string::npos)
+    string::size_type space = line.find_first_of(" \t");
+    if (space == string::npos)
     {
         cout << "Error: usage ADD id|date|home|away|referee|result|HG|AG|HS|AS|HC|AC|HY|AY" << endl;
         return;
@@ -773,14 +773,31 @@ bool QueryProcessor::execute(string line)
     if (line.empty())
         return true;
 
-    vector<string> t = tokenize(line);
-    if (t.empty())
+    if (toLowerCase(line.substr(0, line.find_first_of(" \t"))) == "add")
+    {
+        cmdAdd(line);
         return true;
+    }
+
+    vector<string> t;
+    if (!tokenize(line, t))
+    {
+        cout << "Error: missing closing quote" << endl;
+        return true;
+    }
+    if (t.empty())
+    {
+        cout << "Error: missing command" << endl;
+        return true;
+    }
     string cmd = toLowerCase(t[0]);
 
-    // any query can end with LIMIT n
-    displayLimit = DEFAULT_LIMIT;
-    if (cmd != "add" && t.size() >= 3 && toLowerCase(t[t.size() - 2]) == "limit")
+    // Only row queries accept LIMIT. Other commands may use those words as data.
+    displayLimit = 0;
+    bool rowQuery = cmd == "list" || cmd == "show" || cmd == "get" || cmd == "find" ||
+                    cmd == "range" || cmd == "sort" || cmd == "top" || cmd == "bottom" ||
+                    cmd == "min" || cmd == "max";
+    if (rowQuery && t.size() >= 3 && toLowerCase(t[t.size() - 2]) == "limit")
     {
         int n;
         if (!parseInt(t[t.size() - 1], n) || n <= 0)
@@ -791,6 +808,13 @@ bool QueryProcessor::execute(string line)
         displayLimit = n;
         t.pop_back();
         t.pop_back();
+    }
+
+    if (t.size() != 1 &&
+        (cmd == "help" || cmd == "fields" || cmd == "indexes" || cmd == "exit" || cmd == "quit"))
+    {
+        cout << "Error: " << t[0] << " takes no arguments" << endl;
+        return true;
     }
 
     if (cmd == "help") cmdHelp();
@@ -805,7 +829,6 @@ bool QueryProcessor::execute(string line)
     else if (cmd == "min") cmdMinMax(t, true);
     else if (cmd == "max") cmdMinMax(t, false);
     else if (cmd == "stats") cmdStats(t);
-    else if (cmd == "add") cmdAdd(line);
     else if (cmd == "update") cmdUpdate(t);
     else if (cmd == "delete") cmdDelete(t);
     else if (cmd == "create") cmdCreate(t);
