@@ -1,0 +1,386 @@
+# Premier League 2023/24 - all 380 matches
+# Source: football-data.co.uk, file mmz4281/2324/E0.csv (https://www.football-data.co.uk/englandm.php), downloaded 29 Nov 2026
+# Columns kept from the source: Date, HomeTeam, AwayTeam, Referee, FTR, FTHG, FTAG, HS, AS, HC, AC, HY, AY
+# ID was added by us (match number in the order the source lists them). Dates changed from DD/MM/YYYY to YYYY-MM-DD.
+# Format: one match per line, fields separated by |, lines starting with # are comments
+ID|Date|HomeTeam|AwayTeam|Referee|Result|HomeGoals|AwayGoals|HomeShots|AwayShots|HomeCorners|AwayCorners|HomeYellows|AwayYellows
+1|2023-08-11|Burnley|Man City|C Pawson|A|0|3|6|17|6|5|0|0
+2|2023-08-12|Arsenal|Nott'm Forest|M Oliver|H|2|1|15|6|8|3|2|2
+3|2023-08-12|Bournemouth|West Ham|P Bankes|D|1|1|14|16|10|4|1|4
+4|2023-08-12|Brighton|Luton|D Coote|H|4|1|27|9|6|7|2|2
+5|2023-08-12|Everton|Fulham|S Attwell|A|0|1|19|9|10|4|0|2
+6|2023-08-12|Sheffield United|Crystal Palace|J Brooks|A|0|1|8|24|5|5|3|0
+7|2023-08-12|Newcastle|Aston Villa|A Madley|H|5|1|17|16|6|5|4|4
+8|2023-08-13|Brentford|Tottenham|R Jones|D|2|2|11|18|3|6|1|4
+9|2023-08-13|Chelsea|Liverpool|A Taylor|D|1|1|10|13|4|4|3|3
+10|2023-08-14|Man United|Wolves|S Hooper|H|1|0|15|23|8|7|2|3
+11|2023-08-18|Nott'm Forest|Sheffield United|P Bankes|H|2|1|16|7|6|7|2|3
+12|2023-08-19|Fulham|Brentford|D Bond|A|0|3|10|17|5|5|2|2
+13|2023-08-19|Liverpool|Bournemouth|T Bramall|H|3|1|26|13|10|2|1|3
+14|2023-08-19|Wolves|Brighton|A Madley|A|1|4|16|16|5|3|3|6
+15|2023-08-19|Tottenham|Man United|M Oliver|H|2|0|17|22|5|6|1|3
+16|2023-08-19|Man City|Newcastle|R Jones|H|1|0|14|7|3|0|1|5
+17|2023-08-20|Aston Villa|Everton|A Taylor|H|4|0|13|9|7|6|3|4
+18|2023-08-20|West Ham|Chelsea|J Brooks|H|3|1|12|17|3|9|2|3
+19|2023-08-21|Crystal Palace|Arsenal|D Coote|A|0|1|14|14|1|8|2|1
+20|2023-08-25|Chelsea|Luton|R Jones|H|3|0|19|11|6|4|2|3
+21|2023-08-26|Bournemouth|Tottenham|T Robinson|A|0|2|11|17|6|2|1|3
+22|2023-08-26|Arsenal|Fulham|P Tierney|D|2|2|19|8|8|3|0|3
+23|2023-08-26|Brentford|Crystal Palace|P Bankes|D|1|1|12|15|8|6|0|0
+24|2023-08-26|Everton|Wolves|C Pawson|A|0|1|15|11|7|0|3|4
+25|2023-08-26|Man United|Nott'm Forest|S Attwell|H|3|2|18|9|11|3|4|4
+26|2023-08-26|Brighton|West Ham|A Taylor|A|1|3|25|12|17|4|1|3
+27|2023-08-27|Burnley|Aston Villa|M Salisbury|A|1|3|9|16|4|6|2|0
+28|2023-08-27|Sheffield United|Man City|J Gillett|A|1|2|6|30|1|12|3|0
+29|2023-08-27|Newcastle|Liverpool|J Brooks|A|1|2|23|9|5|9|1|2
+30|2023-09-01|Luton|West Ham|P Tierney|A|1|2|16|9|9|6|1|1
+31|2023-09-02|Sheffield United|Everton|A Madley|D|2|2|13|16|4|6|1|2
+32|2023-09-02|Brentford|Bournemouth|R Madley|D|2|2|21|12|5|2|1|2
+33|2023-09-02|Burnley|Tottenham|D England|A|2|5|16|20|7|4|4|3
+34|2023-09-02|Chelsea|Nott'm Forest|T Robinson|A|0|1|21|7|8|0|3|4
+35|2023-09-02|Man City|Fulham|M Oliver|H|5|1|7|6|4|5|2|4
+36|2023-09-02|Brighton|Newcastle|S Attwell|H|3|1|15|9|5|3|4|4
+37|2023-09-03|Crystal Palace|Wolves|R Jones|H|3|2|16|12|4|2|1|3
+38|2023-09-03|Liverpool|Aston Villa|S Hooper|H|3|0|17|9|7|3|0|1
+39|2023-09-03|Arsenal|Man United|A Taylor|H|3|1|17|10|12|3|2|3
+40|2023-09-16|Wolves|Liverpool|M Oliver|A|1|3|11|16|4|4|1|3
+41|2023-09-16|Aston Villa|Crystal Palace|D England|H|3|1|16|6|4|2|5|3
+42|2023-09-16|Fulham|Luton|M Salisbury|H|1|0|13|7|6|2|2|2
+43|2023-09-16|Man United|Brighton|J Gillett|A|1|3|14|10|8|1|2|2
+44|2023-09-16|Tottenham|Sheffield United|P Bankes|H|2|1|28|7|15|2|6|5
+45|2023-09-16|West Ham|Man City|A Madley|A|1|3|6|29|4|11|3|2
+46|2023-09-16|Newcastle|Brentford|C Pawson|H|1|0|9|11|8|3|3|5
+47|2023-09-17|Bournemouth|Chelsea|D Coote|D|0|0|13|14|1|7|1|5
+48|2023-09-17|Everton|Arsenal|S Hooper|A|0|1|8|13|1|11|1|1
+49|2023-09-18|Nott'm Forest|Burnley|R Jones|D|1|1|14|10|5|4|2|3
+50|2023-09-23|Crystal Palace|Fulham|P Tierney|D|0|0|7|10|3|2|3|2
+51|2023-09-23|Luton|Wolves|J Smith|D|1|1|20|3|10|1|0|2
+52|2023-09-23|Man City|Nott'm Forest|A Taylor|H|2|0|7|10|6|6|3|7
+53|2023-09-23|Brentford|Everton|M Oliver|A|1|3|12|18|1|4|2|2
+54|2023-09-23|Burnley|Man United|T Harrington|A|0|1|12|11|9|5|1|2
+55|2023-09-24|Arsenal|Tottenham|R Jones|D|2|2|13|13|11|4|3|4
+56|2023-09-24|Brighton|Bournemouth|J Brooks|H|3|1|13|12|4|4|3|3
+57|2023-09-24|Chelsea|Aston Villa|J Gillett|A|0|1|10|15|5|11|2|3
+58|2023-09-24|Liverpool|West Ham|C Kavanagh|H|3|1|22|11|7|4|0|2
+59|2023-09-24|Sheffield United|Newcastle|S Attwell|A|0|8|9|22|2|6|3|0
+60|2023-09-30|Aston Villa|Brighton|A Madley|H|6|1|19|11|1|3|4|4
+61|2023-09-30|Bournemouth|Arsenal|M Salisbury|A|0|4|8|15|6|6|0|1
+62|2023-09-30|Everton|Luton|A Taylor|A|1|2|23|9|3|6|0|1
+63|2023-09-30|Man United|Crystal Palace|C Kavanagh|A|0|1|19|8|10|4|3|2
+64|2023-09-30|Newcastle|Burnley|T Bramall|H|2|0|20|8|5|3|1|3
+65|2023-09-30|West Ham|Sheffield United|G Scott|H|2|0|20|16|7|4|1|1
+66|2023-09-30|Wolves|Man City|C Pawson|H|2|1|3|23|0|6|5|4
+67|2023-09-30|Tottenham|Liverpool|S Hooper|H|2|1|24|12|12|5|5|4
+68|2023-10-01|Nott'm Forest|Brentford|P Tierney|D|1|1|6|18|1|11|1|2
+69|2023-10-02|Fulham|Chelsea|T Robinson|A|0|2|10|11|8|1|1|4
+70|2023-10-03|Luton|Burnley|P Bankes|A|1|2|18|14|7|6|4|2
+71|2023-10-07|Luton|Tottenham|J Brooks|A|0|1|12|15|5|6|2|1
+72|2023-10-07|Burnley|Chelsea|S Attwell|A|1|4|10|9|7|3|2|4
+73|2023-10-07|Everton|Bournemouth|D Coote|H|3|0|25|11|8|7|1|2
+74|2023-10-07|Fulham|Sheffield United|S Barrott|H|3|1|20|5|9|4|1|2
+75|2023-10-07|Man United|Brentford|A Madley|H|2|1|21|11|7|5|0|5
+76|2023-10-07|Crystal Palace|Nott'm Forest|C Pawson|D|0|0|8|16|3|7|0|1
+77|2023-10-08|Brighton|Liverpool|A Taylor|D|2|2|14|14|8|1|1|2
+78|2023-10-08|West Ham|Newcastle|P Bankes|D|2|2|5|10|4|2|3|3
+79|2023-10-08|Wolves|Aston Villa|R Jones|D|1|1|8|18|2|10|2|2
+80|2023-10-08|Arsenal|Man City|M Oliver|H|1|0|12|4|5|4|2|3
+81|2023-10-21|Liverpool|Everton|C Pawson|H|2|0|26|6|12|4|1|1
+82|2023-10-21|Bournemouth|Wolves|P Tierney|A|1|2|7|20|3|12|2|6
+83|2023-10-21|Brentford|Burnley|J Smith|H|3|0|23|6|5|5|5|2
+84|2023-10-21|Man City|Brighton|R Jones|H|2|1|10|5|2|2|2|2
+85|2023-10-21|Newcastle|Crystal Palace|T Robinson|H|4|0|10|17|6|8|2|3
+86|2023-10-21|Nott'm Forest|Luton|S Barrott|D|2|2|19|13|4|2|3|0
+87|2023-10-21|Chelsea|Arsenal|C Kavanagh|D|2|2|11|13|2|7|3|3
+88|2023-10-21|Sheffield United|Man United|M Oliver|A|1|2|12|14|5|4|3|1
+89|2023-10-22|Aston Villa|West Ham|D Coote|H|4|1|15|14|8|7|0|1
+90|2023-10-23|Tottenham|Fulham|A Taylor|H|2|0|15|10|3|5|2|0
+91|2023-10-27|Crystal Palace|Tottenham|A Madley|A|1|2|13|10|11|2|2|1
+92|2023-10-28|Chelsea|Brentford|S Hooper|A|0|2|17|7|10|1|1|4
+93|2023-10-28|Arsenal|Sheffield United|T Robinson|H|5|0|13|2|6|1|0|3
+94|2023-10-28|Bournemouth|Burnley|S Barrott|H|2|1|13|6|10|5|2|3
+95|2023-10-28|Wolves|Newcastle|A Taylor|D|2|2|11|13|8|7|1|4
+96|2023-10-29|West Ham|Everton|S Attwell|A|0|1|12|10|4|3|4|1
+97|2023-10-29|Aston Villa|Luton|J Brooks|H|3|1|17|7|6|4|3|2
+98|2023-10-29|Brighton|Fulham|M Salisbury|D|1|1|18|10|7|3|0|3
+99|2023-10-29|Liverpool|Nott'm Forest|C Kavanagh|H|3|0|21|9|8|3|2|3
+100|2023-10-29|Man United|Man City|P Tierney|A|0|3|7|21|7|12|4|1
+101|2023-11-04|Fulham|Man United|J Brooks|A|0|1|18|12|9|4|5|2
+102|2023-11-04|Brentford|West Ham|T Bramall|H|3|2|16|12|4|3|1|4
+103|2023-11-04|Burnley|Crystal Palace|P Bankes|A|0|2|17|4|12|1|0|5
+104|2023-11-04|Everton|Brighton|T Robinson|D|1|1|10|7|3|3|4|2
+105|2023-11-04|Man City|Bournemouth|C Pawson|H|6|1|21|5|12|1|0|1
+106|2023-11-04|Sheffield United|Wolves|R Jones|H|2|1|11|10|4|4|2|3
+107|2023-11-04|Newcastle|Arsenal|S Attwell|H|1|0|9|14|0|11|5|1
+108|2023-11-05|Nott'm Forest|Aston Villa|J Gillett|H|2|0|5|13|0|10|1|1
+109|2023-11-05|Luton|Liverpool|A Madley|D|1|1|8|24|4|7|1|1
+110|2023-11-06|Tottenham|Chelsea|M Oliver|A|1|4|8|17|1|6|1|5
+111|2023-11-11|Wolves|Tottenham|T Robinson|H|2|1|17|6|11|3|4|3
+112|2023-11-11|Arsenal|Burnley|M Oliver|H|3|1|16|8|3|3|0|1
+113|2023-11-11|Crystal Palace|Everton|S Barrott|A|2|3|13|8|9|2|1|4
+114|2023-11-11|Man United|Luton|G Scott|H|1|0|15|10|11|3|0|2
+115|2023-11-11|Bournemouth|Newcastle|C Kavanagh|H|2|0|19|8|6|5|2|1
+116|2023-11-12|Aston Villa|Fulham|S Hooper|H|3|1|12|9|2|2|2|5
+117|2023-11-12|Brighton|Sheffield United|J Brooks|D|1|1|11|9|6|3|3|2
+118|2023-11-12|Liverpool|Brentford|P Tierney|H|3|0|17|16|6|8|1|2
+119|2023-11-12|West Ham|Nott'm Forest|M Salisbury|H|3|2|16|10|9|4|2|2
+120|2023-11-12|Chelsea|Man City|A Taylor|D|4|4|17|15|3|3|5|3
+121|2023-11-25|Man City|Liverpool|C Kavanagh|D|1|1|16|8|9|6|1|3
+122|2023-11-25|Burnley|West Ham|S Barrott|A|1|2|11|11|4|5|1|3
+123|2023-11-25|Luton|Crystal Palace|J Gillett|H|2|1|8|16|4|5|6|1
+124|2023-11-25|Newcastle|Chelsea|S Hooper|H|4|1|14|7|4|2|4|4
+125|2023-11-25|Nott'm Forest|Brighton|A Taylor|A|2|3|18|11|6|4|2|4
+126|2023-11-25|Sheffield United|Bournemouth|A Madley|A|1|3|10|23|4|7|4|1
+127|2023-11-25|Brentford|Arsenal|T Robinson|A|0|1|9|15|1|8|1|1
+128|2023-11-26|Tottenham|Aston Villa|R Jones|A|1|2|18|15|9|3|0|4
+129|2023-11-26|Everton|Man United|J Brooks|A|0|3|24|9|6|5|3|0
+130|2023-11-27|Fulham|Wolves|M Salisbury|H|3|2|12|10|6|2|2|2
+131|2023-12-02|Arsenal|Wolves|P Bankes|H|2|1|19|6|4|0|1|2
+132|2023-12-02|Brentford|Luton|A Taylor|H|3|1|27|7|7|5|1|2
+133|2023-12-02|Burnley|Sheffield United|C Kavanagh|H|5|0|19|6|6|1|2|5
+134|2023-12-02|Nott'm Forest|Everton|P Tierney|A|0|1|13|12|4|3|1|0
+135|2023-12-02|Newcastle|Man United|R Jones|H|1|0|22|8|7|3|1|2
+136|2023-12-03|Bournemouth|Aston Villa|T Bramall|D|2|2|15|11|7|7|5|3
+137|2023-12-03|Chelsea|Brighton|C Pawson|H|3|2|8|18|5|8|3|5
+138|2023-12-03|Liverpool|Fulham|S Attwell|H|4|3|26|9|3|4|0|0
+139|2023-12-03|West Ham|Crystal Palace|M Oliver|D|1|1|9|9|2|3|2|0
+140|2023-12-03|Man City|Tottenham|S Hooper|D|3|3|18|8|10|8|4|4
+141|2023-12-05|Wolves|Burnley|J Gillett|H|1|0|7|12|6|8|2|4
+142|2023-12-05|Luton|Arsenal|S Barrott|A|3|4|6|23|3|8|2|1
+143|2023-12-06|Brighton|Brentford|P Bankes|H|2|1|18|8|7|3|3|1
+144|2023-12-06|Crystal Palace|Bournemouth|C Pawson|A|0|2|16|11|3|9|1|3
+145|2023-12-06|Fulham|Nott'm Forest|J Smith|H|5|0|14|4|6|1|0|1
+146|2023-12-06|Sheffield United|Liverpool|S Hooper|A|0|2|6|15|2|12|2|3
+147|2023-12-06|Aston Villa|Man City|J Brooks|H|1|0|22|2|6|0|2|2
+148|2023-12-06|Man United|Chelsea|C Kavanagh|H|2|1|28|13|12|4|4|0
+149|2023-12-07|Everton|Newcastle|T Robinson|H|3|0|21|13|5|2|3|0
+150|2023-12-07|Tottenham|West Ham|M Salisbury|A|1|2|23|11|8|4|3|3
+151|2023-12-09|Crystal Palace|Liverpool|A Madley|A|1|2|8|14|6|5|5|2
+152|2023-12-09|Brighton|Burnley|S Hooper|D|1|1|29|6|9|1|0|4
+153|2023-12-09|Man United|Bournemouth|P Bankes|A|0|3|20|10|10|4|3|1
+154|2023-12-09|Sheffield United|Brentford|S Attwell|H|1|0|9|10|3|4|5|1
+155|2023-12-09|Wolves|Nott'm Forest|S Barrott|D|1|1|10|8|4|3|0|1
+156|2023-12-09|Aston Villa|Arsenal|J Gillett|H|1|0|10|12|3|3|4|2
+157|2023-12-10|Everton|Chelsea|M Oliver|H|2|0|9|16|4|8|2|2
+158|2023-12-10|Fulham|West Ham|P Tierney|H|5|0|14|9|3|6|2|1
+159|2023-12-10|Luton|Man City|T Robinson|A|1|2|4|18|6|3|2|1
+160|2023-12-10|Tottenham|Newcastle|C Kavanagh|H|4|1|23|9|3|6|1|3
+161|2023-12-15|Nott'm Forest|Tottenham|J Gillett|A|0|2|15|12|6|4|2|4
+162|2023-12-16|Chelsea|Sheffield United|A Madley|H|2|0|15|6|7|6|1|3
+163|2023-12-16|Man City|Crystal Palace|P Tierney|D|2|2|19|5|6|1|1|1
+164|2023-12-16|Newcastle|Fulham|S Barrott|H|3|0|27|6|5|1|0|2
+165|2023-12-16|Burnley|Everton|A Taylor|A|0|2|14|9|8|6|0|1
+166|2023-12-17|Arsenal|Brighton|T Robinson|H|2|0|26|6|10|1|1|3
+167|2023-12-17|Brentford|Aston Villa|D Coote|A|1|2|4|15|7|12|6|4
+168|2023-12-17|West Ham|Wolves|C Kavanagh|H|3|0|13|14|6|6|3|1
+169|2023-12-17|Liverpool|Man United|M Oliver|D|0|0|34|6|12|0|2|4
+170|2023-12-21|Crystal Palace|Brighton|J Brooks|D|1|1|11|18|3|1|5|2
+171|2023-12-22|Aston Villa|Sheffield United|A Taylor|D|1|1|12|5|9|1|3|3
+172|2023-12-23|West Ham|Man United|S Hooper|H|2|0|12|11|4|4|2|3
+173|2023-12-23|Fulham|Burnley|R Welch|A|0|2|19|7|8|6|2|1
+174|2023-12-23|Luton|Newcastle|D England|H|1|0|16|15|6|7|2|1
+175|2023-12-23|Nott'm Forest|Bournemouth|R Jones|A|2|3|11|18|6|6|0|3
+176|2023-12-23|Tottenham|Everton|S Attwell|H|2|1|13|18|3|8|1|4
+177|2023-12-23|Liverpool|Arsenal|C Kavanagh|D|1|1|13|13|4|5|2|5
+178|2023-12-24|Wolves|Chelsea|D Coote|H|2|1|14|16|10|6|3|5
+179|2023-12-26|Newcastle|Nott'm Forest|C Kavanagh|A|1|3|19|15|10|2|3|3
+180|2023-12-26|Bournemouth|Fulham|T Robinson|H|3|0|16|8|6|5|0|2
+181|2023-12-26|Sheffield United|Luton|S Allison|A|2|3|21|12|9|4|5|0
+182|2023-12-26|Burnley|Liverpool|P Tierney|A|0|2|9|19|4|4|2|1
+183|2023-12-26|Man United|Aston Villa|C Pawson|H|3|2|13|10|3|6|1|3
+184|2023-12-27|Brentford|Wolves|A Madley|A|1|4|14|11|8|2|1|1
+185|2023-12-27|Chelsea|Crystal Palace|M Salisbury|H|2|1|9|13|4|3|3|2
+186|2023-12-27|Everton|Man City|J Brooks|A|1|3|7|23|8|4|4|2
+187|2023-12-28|Brighton|Tottenham|J Gillett|H|4|2|15|19|7|6|3|2
+188|2023-12-28|Arsenal|West Ham|M Oliver|A|0|2|30|6|10|3|2|0
+189|2023-12-30|Luton|Chelsea|P Tierney|A|2|3|15|12|7|2|2|2
+190|2023-12-30|Aston Villa|Burnley|S Attwell|H|3|2|19|9|6|2|4|1
+191|2023-12-30|Crystal Palace|Brentford|R Jones|H|3|1|13|9|7|4|0|1
+192|2023-12-30|Man City|Sheffield United|D Coote|H|2|0|18|4|12|2|1|1
+193|2023-12-30|Wolves|Everton|T Bramall|H|3|0|12|10|5|2|2|3
+194|2023-12-30|Nott'm Forest|Man United|T Robinson|H|2|1|8|10|4|5|2|4
+195|2023-12-31|Fulham|Arsenal|J Smith|H|2|1|15|13|5|4|4|1
+196|2023-12-31|Tottenham|Bournemouth|S Hooper|H|3|1|12|24|4|13|3|3
+197|2024-01-01|Liverpool|Newcastle|A Taylor|H|4|2|34|5|7|3|3|5
+198|2024-01-02|West Ham|Brighton|S Barrott|D|0|0|6|22|2|0|1|0
+199|2024-01-12|Burnley|Luton|T Harrington|D|1|1|13|14|2|8|1|0
+200|2024-01-13|Chelsea|Fulham|A Taylor|H|1|0|17|14|6|4|5|1
+201|2024-01-13|Newcastle|Man City|C Kavanagh|A|2|3|12|27|3|13|1|2
+202|2024-01-14|Everton|Aston Villa|D Coote|D|0|0|10|16|4|5|1|4
+203|2024-01-14|Man United|Tottenham|J Brooks|D|2|2|9|16|8|13|2|1
+204|2024-01-20|Arsenal|Crystal Palace|P Tierney|H|5|0|21|12|6|7|0|0
+205|2024-01-20|Brentford|Nott'm Forest|D England|H|3|2|11|12|6|4|1|3
+206|2024-01-21|Sheffield United|West Ham|M Salisbury|D|2|2|21|16|4|1|3|1
+207|2024-01-21|Bournemouth|Liverpool|A Madley|A|0|4|11|14|8|5|1|2
+208|2024-01-22|Brighton|Wolves|C Pawson|D|0|0|11|8|8|2|1|4
+209|2024-01-30|Nott'm Forest|Arsenal|S Hooper|A|1|2|9|19|2|11|0|1
+210|2024-01-30|Fulham|Everton|T Bramall|D|0|0|25|21|15|6|1|2
+211|2024-01-30|Luton|Brighton|R Jones|H|4|0|18|9|7|4|2|2
+212|2024-01-30|Crystal Palace|Sheffield United|T Harrington|H|3|2|12|9|11|1|1|4
+213|2024-01-30|Aston Villa|Newcastle|J Brooks|A|1|3|12|14|8|7|4|1
+214|2024-01-31|Man City|Burnley|S Barrott|H|3|1|14|8|7|3|2|2
+215|2024-01-31|Tottenham|Brentford|D Coote|H|3|2|19|9|5|3|2|3
+216|2024-01-31|Liverpool|Chelsea|P Tierney|H|4|1|28|4|8|1|2|4
+217|2024-02-01|West Ham|Bournemouth|T Robinson|D|1|1|9|9|1|5|1|3
+218|2024-02-01|Wolves|Man United|J Gillett|A|3|4|16|21|4|5|2|5
+219|2024-02-03|Everton|Tottenham|M Oliver|D|2|2|14|9|9|5|3|0
+220|2024-02-03|Brighton|Crystal Palace|S Hooper|H|4|1|13|7|3|2|1|3
+221|2024-02-03|Burnley|Fulham|D Bond|D|2|2|12|15|2|13|2|2
+222|2024-02-03|Newcastle|Luton|T Bramall|D|4|4|19|11|8|2|2|2
+223|2024-02-03|Sheffield United|Aston Villa|P Tierney|A|0|5|10|14|3|4|1|0
+224|2024-02-04|Bournemouth|Nott'm Forest|R Welch|D|1|1|9|8|11|6|3|2
+225|2024-02-04|Chelsea|Wolves|T Robinson|A|2|4|15|14|10|1|3|2
+226|2024-02-04|Man United|West Ham|A Madley|H|3|0|12|22|5|8|0|1
+227|2024-02-04|Arsenal|Liverpool|A Taylor|H|3|1|15|10|2|4|6|2
+228|2024-02-05|Brentford|Man City|J Gillett|A|1|3|9|25|8|13|1|0
+229|2024-02-10|Man City|Everton|J Brooks|H|2|0|19|5|9|0|0|2
+230|2024-02-10|Fulham|Bournemouth|D England|H|3|1|7|25|1|14|1|2
+231|2024-02-10|Liverpool|Burnley|T Robinson|H|3|1|25|9|9|3|3|2
+232|2024-02-10|Luton|Sheffield United|C Kavanagh|A|1|3|20|7|13|1|1|2
+233|2024-02-10|Tottenham|Brighton|S Barrott|H|2|1|16|6|9|6|2|3
+234|2024-02-10|Wolves|Brentford|S Hooper|A|0|2|17|9|7|4|2|3
+235|2024-02-10|Nott'm Forest|Newcastle|A Taylor|A|2|3|13|7|4|4|1|2
+236|2024-02-11|West Ham|Arsenal|C Pawson|A|0|6|5|25|2|6|4|0
+237|2024-02-11|Aston Villa|Man United|R Jones|A|1|2|23|17|10|8|3|2
+238|2024-02-12|Crystal Palace|Chelsea|M Oliver|A|1|3|13|14|1|7|2|2
+239|2024-02-17|Brentford|Liverpool|M Oliver|A|1|4|15|15|1|6|2|1
+240|2024-02-17|Burnley|Arsenal|J Gillett|A|0|5|8|16|4|6|2|1
+241|2024-02-17|Fulham|Aston Villa|L Smith|A|1|2|15|12|4|4|5|2
+242|2024-02-17|Newcastle|Bournemouth|M Salisbury|D|2|2|17|12|4|2|1|3
+243|2024-02-17|Nott'm Forest|West Ham|T Bramall|H|2|0|19|10|5|3|4|4
+244|2024-02-17|Tottenham|Wolves|A Taylor|A|1|2|15|12|10|4|0|1
+245|2024-02-17|Man City|Chelsea|A Madley|D|1|1|31|9|12|1|1|3
+246|2024-02-18|Sheffield United|Brighton|S Attwell|A|0|5|6|24|5|10|1|4
+247|2024-02-18|Luton|Man United|D Coote|A|1|2|22|21|8|6|3|5
+248|2024-02-19|Everton|Crystal Palace|P Tierney|D|1|1|19|10|3|6|0|2
+249|2024-02-20|Man City|Brentford|D England|H|1|0|25|6|10|1|2|4
+250|2024-02-21|Liverpool|Luton|A Madley|H|4|1|29|12|13|4|1|4
+251|2024-02-24|Aston Villa|Nott'm Forest|S Barrott|H|4|2|16|10|7|2|1|2
+252|2024-02-24|Brighton|Everton|T Harrington|D|1|1|23|6|11|3|2|3
+253|2024-02-24|Crystal Palace|Burnley|L Smith|H|3|0|15|2|12|3|3|1
+254|2024-02-24|Man United|Fulham|M Oliver|A|1|2|21|17|10|9|2|5
+255|2024-02-24|Bournemouth|Man City|J Gillett|A|0|1|13|15|3|8|2|2
+256|2024-02-24|Arsenal|Newcastle|P Tierney|H|4|1|18|3|9|0|1|0
+257|2024-02-25|Wolves|Sheffield United|D Bond|H|1|0|13|12|5|6|2|1
+258|2024-02-26|West Ham|Brentford|S Hooper|H|4|2|17|14|1|7|1|2
+259|2024-03-02|Brentford|Chelsea|J Gillett|D|2|2|14|17|0|6|3|1
+260|2024-03-02|Everton|West Ham|C Pawson|A|1|3|22|12|4|5|1|2
+261|2024-03-02|Fulham|Brighton|S Hooper|H|3|0|12|15|2|6|1|2
+262|2024-03-02|Newcastle|Wolves|T Robinson|H|3|0|14|12|3|5|0|1
+263|2024-03-02|Nott'm Forest|Liverpool|P Tierney|A|0|1|8|22|3|12|2|2
+264|2024-03-02|Tottenham|Crystal Palace|J Brooks|H|3|1|14|4|11|1|1|2
+265|2024-03-02|Luton|Aston Villa|M Oliver|A|2|3|13|12|8|6|1|4
+266|2024-03-03|Burnley|Bournemouth|D Coote|A|0|2|20|10|7|2|2|4
+267|2024-03-03|Man City|Man United|A Madley|H|3|1|27|3|15|2|0|1
+268|2024-03-04|Sheffield United|Arsenal|S Barrott|A|0|6|4|22|0|7|1|0
+269|2024-03-09|Man United|Everton|S Hooper|H|2|0|15|23|5|8|1|2
+270|2024-03-09|Bournemouth|Sheffield United|A Taylor|D|2|2|32|13|10|3|3|5
+271|2024-03-09|Crystal Palace|Luton|S Singh|D|1|1|21|8|8|6|2|3
+272|2024-03-09|Wolves|Fulham|T Harrington|H|2|1|8|23|3|4|2|2
+273|2024-03-09|Arsenal|Brentford|R Jones|H|2|1|17|9|10|4|2|4
+274|2024-03-10|Aston Villa|Tottenham|C Kavanagh|A|0|4|10|9|6|4|0|2
+275|2024-03-10|Brighton|Nott'm Forest|M Salisbury|H|1|0|10|9|6|3|4|4
+276|2024-03-10|West Ham|Burnley|D England|D|2|2|22|11|4|4|2|4
+277|2024-03-10|Liverpool|Man City|M Oliver|D|1|1|19|10|7|4|0|3
+278|2024-03-11|Chelsea|Newcastle|J Brooks|H|3|2|12|11|0|4|3|1
+279|2024-03-13|Bournemouth|Luton|S Allison|H|4|3|24|8|11|3|1|2
+280|2024-03-16|Burnley|Brentford|D Bond|H|2|1|17|9|5|4|2|4
+281|2024-03-16|Luton|Nott'm Forest|D England|D|1|1|10|16|6|7|1|2
+282|2024-03-16|Fulham|Tottenham|R Jones|H|3|0|16|14|4|5|2|3
+283|2024-03-17|West Ham|Aston Villa|J Gillett|D|1|1|13|13|7|11|3|3
+284|2024-03-30|Newcastle|West Ham|R Jones|H|4|3|24|10|3|4|1|1
+285|2024-03-30|Bournemouth|Everton|S Barrott|H|2|1|11|7|9|8|1|2
+286|2024-03-30|Chelsea|Burnley|D England|D|2|2|33|18|12|4|2|2
+287|2024-03-30|Nott'm Forest|Crystal Palace|C Kavanagh|D|1|1|12|10|4|6|1|1
+288|2024-03-30|Sheffield United|Fulham|T Robinson|D|3|3|8|24|2|15|4|1
+289|2024-03-30|Tottenham|Luton|J Gillett|H|2|1|17|7|3|6|2|4
+290|2024-03-30|Aston Villa|Wolves|P Tierney|H|2|0|11|13|5|4|3|4
+291|2024-03-30|Brentford|Man United|S Hooper|D|1|1|31|11|14|4|2|2
+292|2024-03-31|Liverpool|Brighton|D Coote|H|2|1|30|9|8|4|5|3
+293|2024-03-31|Man City|Arsenal|A Taylor|D|0|0|12|6|7|4|0|2
+294|2024-04-02|Newcastle|Everton|T Harrington|D|1|1|18|10|7|3|0|3
+295|2024-04-02|Nott'm Forest|Fulham|M Oliver|H|3|1|16|18|3|8|0|0
+296|2024-04-02|Bournemouth|Crystal Palace|G Scott|H|1|0|11|3|9|2|3|2
+297|2024-04-02|Burnley|Wolves|T Bramall|D|1|1|13|8|7|4|0|2
+298|2024-04-02|West Ham|Tottenham|J Brooks|D|1|1|11|13|9|5|1|4
+299|2024-04-03|Arsenal|Luton|C Pawson|H|2|0|13|5|3|1|1|1
+300|2024-04-03|Brentford|Brighton|A Madley|D|0|0|5|24|1|5|1|1
+301|2024-04-03|Man City|Aston Villa|D England|H|4|1|25|8|2|3|1|2
+302|2024-04-04|Liverpool|Sheffield United|S Attwell|H|3|1|29|8|13|1|0|1
+303|2024-04-04|Chelsea|Man United|J Gillett|H|4|3|28|19|12|3|3|0
+304|2024-04-06|Crystal Palace|Man City|P Tierney|A|2|4|7|18|2|9|1|1
+305|2024-04-06|Aston Villa|Brentford|M Salisbury|D|3|3|11|8|11|3|2|2
+306|2024-04-06|Everton|Burnley|M Oliver|H|1|0|12|6|3|5|2|1
+307|2024-04-06|Fulham|Newcastle|S Allison|A|0|1|14|12|14|3|1|2
+308|2024-04-06|Luton|Bournemouth|A Madley|H|2|1|19|8|7|2|0|0
+309|2024-04-06|Wolves|West Ham|T Harrington|A|1|2|14|11|4|4|5|2
+310|2024-04-06|Brighton|Arsenal|J Brooks|A|0|3|10|20|8|7|1|2
+311|2024-04-07|Man United|Liverpool|A Taylor|D|2|2|9|28|6|11|5|2
+312|2024-04-07|Sheffield United|Chelsea|R Jones|D|2|2|11|6|7|6|4|2
+313|2024-04-07|Tottenham|Nott'm Forest|S Hooper|H|3|1|17|13|12|2|2|3
+314|2024-04-13|Newcastle|Tottenham|T Robinson|H|4|0|18|11|16|3|0|4
+315|2024-04-13|Brentford|Sheffield United|S Barrott|H|2|0|9|8|3|6|3|1
+316|2024-04-13|Burnley|Brighton|S Hooper|D|1|1|11|20|4|5|1|2
+317|2024-04-13|Man City|Luton|J Brooks|H|5|1|33|4|12|1|1|0
+318|2024-04-13|Nott'm Forest|Wolves|C Pawson|D|2|2|18|11|10|1|2|3
+319|2024-04-13|Bournemouth|Man United|T Harrington|D|2|2|20|8|7|2|4|0
+320|2024-04-14|Liverpool|Crystal Palace|C Kavanagh|A|0|1|21|8|11|1|1|1
+321|2024-04-14|West Ham|Fulham|S Attwell|A|0|2|15|18|8|3|1|2
+322|2024-04-14|Arsenal|Aston Villa|D Coote|A|0|2|18|11|4|6|3|1
+323|2024-04-15|Chelsea|Everton|P Tierney|H|6|0|14|10|4|8|1|4
+324|2024-04-20|Luton|Brentford|J Gillett|A|1|5|6|21|4|9|1|2
+325|2024-04-20|Sheffield United|Burnley|A Madley|A|1|4|18|16|11|2|1|0
+326|2024-04-20|Wolves|Arsenal|P Tierney|A|0|2|5|24|1|2|3|2
+327|2024-04-21|Everton|Nott'm Forest|A Taylor|H|2|0|7|8|6|4|3|2
+328|2024-04-21|Aston Villa|Bournemouth|T Robinson|H|3|1|14|14|8|4|1|3
+329|2024-04-21|Crystal Palace|West Ham|G Scott|H|5|2|18|4|4|0|3|2
+330|2024-04-21|Fulham|Liverpool|C Pawson|A|1|3|12|14|1|4|3|0
+331|2024-04-23|Arsenal|Chelsea|S Hooper|H|5|0|27|7|4|2|2|2
+332|2024-04-24|Wolves|Bournemouth|S Attwell|A|0|1|15|21|8|12|4|1
+333|2024-04-24|Crystal Palace|Newcastle|T Bramall|H|2|0|20|7|7|2|3|3
+334|2024-04-24|Everton|Liverpool|A Madley|H|2|0|16|23|4|13|0|3
+335|2024-04-24|Man United|Sheffield United|M Salisbury|H|4|2|25|10|9|4|0|1
+336|2024-04-25|Brighton|Man City|J Gillett|A|0|4|7|14|4|4|2|0
+337|2024-04-27|West Ham|Liverpool|A Taylor|D|2|2|11|28|5|8|0|2
+338|2024-04-27|Fulham|Crystal Palace|S Attwell|D|1|1|9|14|5|9|0|2
+339|2024-04-27|Man United|Burnley|J Brooks|D|1|1|27|16|6|5|1|3
+340|2024-04-27|Newcastle|Sheffield United|T Harrington|H|5|1|20|15|4|5|0|0
+341|2024-04-27|Wolves|Luton|D Coote|H|2|1|13|9|4|4|3|1
+342|2024-04-27|Everton|Brentford|D England|H|1|0|18|10|6|6|1|2
+343|2024-04-27|Aston Villa|Chelsea|C Pawson|D|2|2|9|21|2|4|3|5
+344|2024-04-28|Bournemouth|Brighton|P Tierney|H|3|0|15|13|8|2|2|2
+345|2024-04-28|Tottenham|Arsenal|M Oliver|A|2|3|14|9|8|6|2|1
+346|2024-04-28|Nott'm Forest|Man City|S Hooper|A|0|2|14|11|4|5|0|0
+347|2024-05-02|Chelsea|Tottenham|R Jones|H|2|0|16|19|4|9|0|1
+348|2024-05-03|Luton|Everton|T Robinson|D|1|1|18|10|8|7|1|3
+349|2024-05-04|Arsenal|Bournemouth|D Coote|H|3|0|25|7|6|1|2|3
+350|2024-05-04|Brentford|Fulham|G Scott|D|0|0|7|15|7|6|1|1
+351|2024-05-04|Burnley|Newcastle|A Taylor|A|1|4|17|23|4|11|2|2
+352|2024-05-04|Sheffield United|Nott'm Forest|C Kavanagh|A|1|3|17|15|5|3|0|1
+353|2024-05-04|Man City|Wolves|C Pawson|H|5|1|20|2|6|0|0|4
+354|2024-05-05|Brighton|Aston Villa|R Jones|H|1|0|15|2|7|3|2|1
+355|2024-05-05|Chelsea|West Ham|A Madley|H|5|0|25|13|8|6|1|3
+356|2024-05-05|Liverpool|Tottenham|P Tierney|H|4|2|25|11|8|3|1|4
+357|2024-05-06|Crystal Palace|Man United|J Gillett|H|4|0|18|7|6|3|1|1
+358|2024-05-11|Fulham|Man City|A Taylor|A|0|4|1|16|1|7|1|0
+359|2024-05-11|Bournemouth|Brentford|M Donohue|A|1|2|13|11|3|8|2|2
+360|2024-05-11|Everton|Sheffield United|S Attwell|H|1|0|15|13|3|6|1|2
+361|2024-05-11|Newcastle|Brighton|D England|D|1|1|18|15|8|4|3|4
+362|2024-05-11|Tottenham|Burnley|J Gillett|H|2|1|21|7|9|3|3|5
+363|2024-05-11|West Ham|Luton|M Oliver|H|3|1|24|4|7|6|1|3
+364|2024-05-11|Wolves|Crystal Palace|T Bramall|A|1|3|13|13|8|3|3|2
+365|2024-05-11|Nott'm Forest|Chelsea|T Harrington|A|2|3|20|12|5|6|2|3
+366|2024-05-12|Man United|Arsenal|P Tierney|A|0|1|14|11|4|7|0|2
+367|2024-05-13|Aston Villa|Liverpool|S Hooper|D|3|3|19|14|5|4|1|1
+368|2024-05-14|Tottenham|Man City|C Kavanagh|A|0|2|10|8|7|4|3|3
+369|2024-05-15|Brighton|Chelsea|M Salisbury|A|1|2|12|13|4|6|2|2
+370|2024-05-15|Man United|Newcastle|R Jones|H|3|2|17|21|9|9|3|3
+371|2024-05-19|Arsenal|Everton|M Oliver|H|2|1|26|5|8|1|4|3
+372|2024-05-19|Brentford|Newcastle|S Hooper|A|2|4|10|12|3|0|4|4
+373|2024-05-19|Brighton|Man United|C Pawson|A|0|2|17|11|7|5|1|3
+374|2024-05-19|Burnley|Nott'm Forest|G Scott|A|1|2|20|12|4|3|1|0
+375|2024-05-19|Chelsea|Bournemouth|A Taylor|H|2|1|16|22|6|5|2|3
+376|2024-05-19|Crystal Palace|Aston Villa|D Bond|H|5|0|15|8|2|4|1|4
+377|2024-05-19|Liverpool|Wolves|C Kavanagh|H|2|0|36|4|10|2|1|1
+378|2024-05-19|Luton|Fulham|M Donohue|A|2|4|15|15|4|4|5|4
+379|2024-05-19|Man City|West Ham|J Brooks|H|3|1|28|3|11|2|0|1
+380|2024-05-19|Sheffield United|Tottenham|A Madley|A|0|3|6|18|2|6|2|0
