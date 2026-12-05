@@ -1,0 +1,9 @@
+build/
+cmake-build-*/
+*.exe
+*.o
+minidb
+matches_backup.txt
+CMakeLists.txt.user
+.vscode/
+.idea/
